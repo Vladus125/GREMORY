@@ -5,4 +5,22 @@
   --color-accent: #c2a477;
   --color-text: #e7e7e7;
   --color-muted: #858993;
+
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  --sidebar-width: 270px;
+  --header-height: 100px;
+
+  /* Borders */
+  --radius--sm: 4px;
+  --radius--md: 8px;
+  --radius--lg: 12px;
+  --radius--xl: 16px;
+
+  --border-width: 1px;
+
+  --border-color: #41445c;
 }

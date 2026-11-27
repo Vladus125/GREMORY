@@ -1,0 +1,38 @@
+body {
+  padding: 30px;
+}
+
+.container {
+  border: 5px solid red;
+  max-width: 800px;
+  margin: 0 auto;
+  height: 1800px;
+  position: relative;
+}
+
+.item {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 50px;
+  text-align: center;
+}
+
+.item_1 {
+  background-color: rgb(240, 176, 92);
+}
+.item_2 {
+  background-color: rgb(76, 232, 193);
+  position: sticky;
+
+  top: 0px;
+  left: 0px;
+}
+.item_3 {
+  background-color: rgb(37, 106, 255);
+}
+.item_4 {
+  background-color: rgb(180, 81, 255);
+  position: sticky;
+  top: 0px;
+  left: 0px;
+}
