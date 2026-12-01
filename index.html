@@ -9,11 +9,98 @@
     <link rel="stylesheet" href="./css/variables.css" />
     <link rel="stylesheet" href="./css/style.css" />
     <link rel="stylesheet" href="./css/responsive.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="./js/app.js" defer></script>
     <script src="./js/app.js" defer></script>
   </head>
   <body>
     <div class="app">
-      <aside class="sidebar">Sidebar</aside>
+      <aside class="sidebar">
+        <div class="sidebar__content">
+          <div class="sidebar__header">
+            <img class="sidebar__logo" src="./assets/icons/logo.svg" alt="" />
+            <div class="sidebar__brand">
+              <span class="sidebar__title">GREMORY</span>
+              <span class="sidebar__subtitle"
+                >Personal Intelligence System</span
+              >
+            </div>
+          </div>
+          <nav class="sidebar__nav">
+            <ul class="sidebar__list">
+              <li class="sidebar__list-item">
+                <a
+                  class="sidebar__link sidebar__link--active"
+                  href="./index.html"
+                  aria-current="page"
+                >
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="house"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Dashboard</span>
+                </a>
+              </li>
+              <li class="sidebar__list-item">
+                <a class="sidebar__link" href="#">
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="folder"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Projects</span>
+                </a>
+              </li>
+              <li class="sidebar__list-item">
+                <a class="sidebar__link" href="#">
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="target"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Goals</span>
+                </a>
+              </li>
+              <li class="sidebar__list-item">
+                <a class="sidebar__link" href="#">
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="file-text"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Notes</span>
+                </a>
+              </li>
+              <li class="sidebar__list-item">
+                <a class="sidebar__link" href="#">
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="chart-no-axes-column"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Analytics</span>
+                </a>
+              </li>
+            </ul>
+
+            <hr class="divider" />
+
+            <ul class="sidebar__list">
+              <li class="sidebar__list-item">
+                <a class="sidebar__link" href="#">
+                  <i
+                    class="sidebar__icon"
+                    data-lucide="settings"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="sidebar__link-text">Settings</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
 
       <div class="app-content">
         <header class="header">Header</header>

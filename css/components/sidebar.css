@@ -1,0 +1,67 @@
+.sidebar {
+  background-color: var(--color-surface);
+  flex: 0 0 var(--sidebar-width);
+
+  padding: var(--spacing-lg);
+
+  border-right: var(--border-width) solid var(--border-color);
+}
+
+.sidebar__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-spacing);
+}
+
+.sidebar__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar__logo {
+  width: 40px;
+}
+
+.sidebar__title {
+  display: block;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-title);
+}
+
+.sidebar__subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-muted);
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-spacing);
+}
+
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.sidebar__list-item {
+  list-style: none;
+  border: 1px solid greenyellow;
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm-md);
+}
+
+.sidebar__icon {
+  width: var(--icon-size-lg);
+  height: var(--icon-size-lg);
+  stroke-width: var(--icon-stroke-width);
+  color: var(--color-muted);
+}
