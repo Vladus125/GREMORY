@@ -1,3 +1,4 @@
+/* Sidebar Layout */
 .sidebar {
   background-color: var(--color-surface);
   flex: 0 0 var(--sidebar-width);
@@ -13,6 +14,7 @@
   gap: var(--gap-spacing);
 }
 
+/* Sidebar Brand */
 .sidebar__header {
   display: flex;
   align-items: center;
@@ -35,6 +37,7 @@
   color: var(--color-muted);
 }
 
+/* Sidebar Navigation */
 .sidebar__nav {
   display: flex;
   flex-direction: column;
@@ -49,19 +52,59 @@
 
 .sidebar__list-item {
   list-style: none;
-  border: 1px solid greenyellow;
 }
 
 .sidebar__link {
   display: flex;
   align-items: center;
   gap: var(--spacing-md);
+  color: var(--color-muted);
   padding: var(--spacing-sm-md);
+  border-radius: var(--radius-lg);
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal),
+    transform var(--transition-fast);
 }
 
 .sidebar__icon {
   width: var(--icon-size-lg);
   height: var(--icon-size-lg);
   stroke-width: var(--icon-stroke-width);
-  color: var(--color-muted);
+}
+
+/* Sidebar Interactive States */
+.sidebar__link:hover {
+  background-color: var(--color-hover);
+  color: var(--color-text);
+}
+
+.sidebar__link:active {
+  transform: scale(0.95);
+}
+
+.sidebar__link--active,
+.sidebar__link--active:hover {
+  background-color: var(--color-active);
+  color: var(--color-text);
+}
+
+.sidebar__link--active .sidebar__icon {
+  color: var(--color-accent);
+}
+
+.sidebar__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/*Sidebar Media request*/
+@media (prefers-reduced-motion: reduce) {
+  .sidebar__link {
+    transition: none;
+  }
+
+  .sidebar__link:active {
+    transform: none;
+  }
 }

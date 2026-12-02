@@ -2,10 +2,12 @@
   /* Main Colors */
   --color-background: #0d0f17;
   --color-surface: #10121c;
+  --color-hover: #242735;
   --color-card: #181a25;
   --color-accent: #b69af5;
   --color-text: #f1f2f6;
   --color-muted: #a1a5b5;
+  --color-active: #342957;
 
   /* Additional Colors */
   --color-cyan: #50cad5;
@@ -68,4 +70,9 @@
   /* Borders */
   --border-width: 1px;
   --border-color: #303341;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+  --transition-slow: 300ms ease;
 }
