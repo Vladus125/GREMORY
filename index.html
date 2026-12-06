@@ -103,7 +103,44 @@
       </aside>
 
       <div class="app-content">
-        <header class="header">Header</header>
+        <header class="header">
+          <div class="header__search">
+            <i
+              class="header__search-icon"
+              data-lucide="search"
+              aria-hidden="true"
+            ></i>
+            <input
+              type="search"
+              class="header__search-input"
+              aria-label="Search"
+              placeholder="Search anything..."
+            />
+          </div>
+          <div class="header__actions">
+            <button
+              class="header__notifications"
+              type="button"
+              aria-label="Notifications"
+            >
+              <i
+                class="header__notifications-icon"
+                data-lucide="bell"
+                aria-hidden="true"
+              ></i>
+            </button>
+            <hr class="divider divider--vertical" />
+            <button class="header__profile" type="button" aria-label="Profile">
+              <span class="header__avatar">PG</span>
+              <i
+                class="header__profile-icon"
+                data-lucide="chevron-down"
+                aria-hidden="true"
+              ></i>
+            </button>
+          </div>
+        </header>
+
         <main class="main dashboard" id="main-content">
           <section class="main-section welcome-section"></section>
           <section class="main-section statistics-section">

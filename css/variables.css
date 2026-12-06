@@ -71,6 +71,9 @@
   --border-width: 1px;
   --border-color: #303341;
 
+  /* Buttons */
+  --icon-button-size: 44px;
+
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-normal: 200ms ease;

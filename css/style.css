@@ -30,11 +30,6 @@ img {
   display: flex;
 }
 
-/* .sidebar,
-.app-content {
-  border: 2px solid white;
-} */
-
 .app-content {
   flex: 1;
   min-width: 0;
@@ -47,15 +42,10 @@ img {
   border-top: var(--border-width) solid var(--border-color);
 }
 
-/* .header,
-.main {
-  border: 3px solid lightblue;
-} */
-
-.header {
-  background-color: var(--color-surface);
-  height: var(--header-height);
-  flex-shrink: 0;
+.divider--vertical {
+  height: 32px;
+  border: none;
+  border-left: var(--border-width) solid var(--border-color);
 }
 
 .main {
