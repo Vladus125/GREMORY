@@ -1,5 +1,6 @@
 @import "./components/sidebar.css";
 @import "./components/header.css";
+@import "./pages/dashboard.css";
 
 /* Global Styles */
 body {
@@ -52,64 +53,4 @@ img {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
-}
-
-.dashboard {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: 1fr 1fr 1.5fr 1.5fr;
-
-  grid-template-areas:
-    "welcome-section welcome-section"
-    "statistics-section statistics-section"
-    "projects-section activity-section"
-    "quick-access-section quick-access-section";
-
-  gap: var(--gap-spacing);
-  padding: 20px;
-}
-
-.main-section {
-  background-color: var(--color-card);
-  min-width: 0;
-  min-height: 100px;
-  border: 1px solid goldenrod;
-}
-
-.welcome-section {
-  grid-area: welcome-section;
-}
-
-.statistics-section {
-  grid-area: statistics-section;
-
-  background-color: transparent;
-
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-
-  gap: var(--gap-spacing);
-  /* padding: var(--spacing-md); */
-
-  border: none;
-}
-.stat-card {
-  background-color: var(--color-card);
-
-  min-width: 0;
-  min-height: 100px;
-
-  border: 1px solid rgb(32, 206, 218);
-}
-
-.projects-section {
-  grid-area: projects-section;
-}
-
-.activity-section {
-  grid-area: activity-section;
-}
-
-.quick-access-section {
-  grid-area: quick-access-section;
 }
