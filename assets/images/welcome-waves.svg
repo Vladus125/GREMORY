@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+  <defs>
+    <!-- The ribbons share a blue-to-violet palette and fade in from the left. -->
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="600" y2="40">
+      <stop offset="0" stop-color="#5269cb" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#5079ec" stop-opacity=".12"/>
+      <stop offset=".48" stop-color="#6284f6" stop-opacity=".32"/>
+      <stop offset=".70" stop-color="#8584f4" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#9b54ed" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="lowerFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <mask id="softBottom" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="180">
+      <rect width="600" height="180" fill="url(#lowerFade)"/>
+    </mask>
+    <linearGradient id="edgeA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0">
+      <stop offset="0" stop-color="#5a72d2" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#5b83ed" stop-opacity=".15"/>
+      <stop offset=".40" stop-color="#749dff" stop-opacity=".85"/>
+      <stop offset=".60" stop-color="#8a91ed" stop-opacity=".42"/>
+      <stop offset=".70" stop-color="#e0cfff" stop-opacity=".8"/>
+      <stop offset=".83" stop-color="#ab7af4" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#a06af1" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="edgeB" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0">
+      <stop offset="0" stop-color="#546bd0" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#6685f6" stop-opacity=".25"/>
+      <stop offset=".54" stop-color="#6979dd" stop-opacity=".08"/>
+      <stop offset=".68" stop-color="#b5a8ff" stop-opacity=".50"/>
+      <stop offset=".76" stop-color="#b88bff" stop-opacity=".70"/>
+      <stop offset="1" stop-color="#9856e9" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="purple" gradientUnits="userSpaceOnUse" x1="410" y1="20" x2="580" y2="115">
+      <stop offset="0" stop-color="#9e79ef" stop-opacity=".03"/>
+      <stop offset=".55" stop-color="#9560ec" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#9c53ef" stop-opacity=".45"/>
+    </linearGradient>
+    <filter id="glow" x="-.2" y="-.6" width="1.4" height="2.2">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="softEdge" x="-.1" y="-.4" width="1.2" height="1.8">
+      <feGaussianBlur stdDeviation=".7"/>
+    </filter>
+    <!-- Two continuous cubic Bezier curves define the crossing ribbons. -->
+    <path id="curveA" d="M 128 184 C 198 135 254 67 340 68 C 395 67 429 86 468 97 C 515 110 555 115 600 86"/>
+    <path id="curveB" d="M 0 184 C 75 137 133 102 206 108 C 287 113 314 145 375 119 C 428 97 459 52 506 32 C 540 17 570 23 600 28"/>
+  </defs>
+
+  <!-- Soft washes beneath the edges, fading toward the bottom. -->
+  <g mask="url(#softBottom)">
+    <path d="M 0 184 C 75 137 133 102 206 108 C 287 113 314 145 375 119 C 428 97 459 52 506 32 C 540 17 570 23 600 28 V 184 H 0 Z" fill="url(#ribbon)" opacity=".47"/>
+    <path d="M 128 184 C 198 135 254 67 340 68 C 395 67 429 86 468 97 C 515 110 555 115 600 86 V 184 Z" fill="url(#ribbon)" opacity=".92"/>
+  </g>
+
+  <!-- Transparent ribbon between the two curves. -->
+  <path d="M 0 184 C 75 137 133 102 206 108 C 287 113 314 145 375 119 C 428 97 459 52 506 32 C 540 17 570 23 600 28 L 600 86 C 555 115 515 110 468 97 C 429 86 395 67 340 68 C 254 67 198 135 128 184 Z" fill="url(#ribbon)" opacity=".73"/>
+  <path d="M 410 102 C 442 80 473 46 506 32 C 540 17 570 23 600 28 L 600 86 C 555 115 515 110 468 97 C 445 91 427 95 410 102 Z" fill="url(#purple)"/>
+
+  <!-- A blurred stroke creates the glow; a fine stroke defines each edge. -->
+  <g fill="none" stroke-linecap="round">
+    <use href="#curveA" stroke="url(#edgeA)" stroke-width="10" opacity=".48" filter="url(#glow)"/>
+    <use href="#curveB" stroke="url(#edgeB)" stroke-width="9" opacity=".32" filter="url(#glow)"/>
+    <use href="#curveB" stroke="url(#edgeB)" stroke-width="1.6" filter="url(#softEdge)"/>
+    <use href="#curveA" stroke="url(#edgeA)" stroke-width="1.8" filter="url(#softEdge)"/>
+  </g>
+</svg>
